@@ -7080,5 +7080,80 @@
     "checked": false,
     "actual_draw": null,
     "accuracy": null
+  },
+  {
+    "predicted_at": "2026-12-11 09:01",
+    "for_draw_number": 2023,
+    "after_draw": "11-12-2026",
+    "predictions": [
+      {
+        "numbers": [
+          10,
+          14,
+          17,
+          26,
+          44
+        ],
+        "stars": [
+          9,
+          11
+        ]
+      },
+      {
+        "numbers": [
+          10,
+          14,
+          24,
+          41,
+          50
+        ],
+        "stars": [
+          8,
+          10
+        ]
+      },
+      {
+        "numbers": [
+          2,
+          10,
+          13,
+          36,
+          50
+        ],
+        "stars": [
+          9,
+          11
+        ]
+      },
+      {
+        "numbers": [
+          13,
+          14,
+          16,
+          34,
+          50
+        ],
+        "stars": [
+          9,
+          12
+        ]
+      },
+      {
+        "numbers": [
+          3,
+          16,
+          17,
+          32,
+          35
+        ],
+        "stars": [
+          2,
+          5
+        ]
+      }
+    ],
+    "checked": false,
+    "actual_draw": null,
+    "accuracy": null
   }
 ]
