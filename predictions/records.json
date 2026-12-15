@@ -7155,5 +7155,80 @@
     "checked": false,
     "actual_draw": null,
     "accuracy": null
+  },
+  {
+    "predicted_at": "2026-12-14 15:27",
+    "for_draw_number": 2007,
+    "after_draw": "11-12-2026",
+    "predictions": [
+      {
+        "numbers": [
+          8,
+          13,
+          17,
+          34,
+          42
+        ],
+        "stars": [
+          4,
+          11
+        ]
+      },
+      {
+        "numbers": [
+          7,
+          29,
+          37,
+          40,
+          44
+        ],
+        "stars": [
+          5,
+          8
+        ]
+      },
+      {
+        "numbers": [
+          13,
+          23,
+          26,
+          27,
+          38
+        ],
+        "stars": [
+          5,
+          8
+        ]
+      },
+      {
+        "numbers": [
+          3,
+          24,
+          27,
+          32,
+          33
+        ],
+        "stars": [
+          4,
+          8
+        ]
+      },
+      {
+        "numbers": [
+          4,
+          11,
+          19,
+          24,
+          28
+        ],
+        "stars": [
+          8,
+          9
+        ]
+      }
+    ],
+    "checked": false,
+    "actual_draw": null,
+    "accuracy": null
   }
 ]
