@@ -7227,6 +7227,129 @@
         ]
       }
     ],
+    "checked": true,
+    "actual_draw": {
+      "date": "15-12-2026",
+      "numbers": [
+        11,
+        19,
+        25,
+        43,
+        50
+      ],
+      "stars": [
+        2,
+        6
+      ],
+      "draw_number": 2007
+    },
+    "accuracy": [
+      {
+        "numbers_match": 0,
+        "stars_match": 0,
+        "matched_numbers": [],
+        "matched_stars": []
+      },
+      {
+        "numbers_match": 0,
+        "stars_match": 0,
+        "matched_numbers": [],
+        "matched_stars": []
+      },
+      {
+        "numbers_match": 0,
+        "stars_match": 0,
+        "matched_numbers": [],
+        "matched_stars": []
+      },
+      {
+        "numbers_match": 0,
+        "stars_match": 0,
+        "matched_numbers": [],
+        "matched_stars": []
+      },
+      {
+        "numbers_match": 2,
+        "stars_match": 0,
+        "matched_numbers": [
+          11,
+          19
+        ],
+        "matched_stars": []
+      }
+    ]
+  },
+  {
+    "predicted_at": "2026-12-18 18:16",
+    "for_draw_number": 2008,
+    "after_draw": "15-12-2026",
+    "predictions": [
+      {
+        "numbers": [
+          7,
+          19,
+          22,
+          38,
+          39
+        ],
+        "stars": [
+          1,
+          3
+        ]
+      },
+      {
+        "numbers": [
+          10,
+          21,
+          26,
+          27,
+          28
+        ],
+        "stars": [
+          1,
+          5
+        ]
+      },
+      {
+        "numbers": [
+          2,
+          3,
+          19,
+          26,
+          38
+        ],
+        "stars": [
+          8,
+          12
+        ]
+      },
+      {
+        "numbers": [
+          13,
+          18,
+          28,
+          39,
+          42
+        ],
+        "stars": [
+          5,
+          10
+        ]
+      },
+      {
+        "numbers": [
+          9,
+          12,
+          25,
+          46,
+          47
+        ],
+        "stars": [
+          4,
+          8
+        ]
+      }
+    ],
     "checked": false,
     "actual_draw": null,
     "accuracy": null
